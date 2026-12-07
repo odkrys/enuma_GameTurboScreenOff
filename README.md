@@ -1,0 +1,2 @@
+Restore the Game Turbo turn-off screen feature by changing the "remove_screen_off_hold_on" flag to false in device_features/enuma.xml using the magisk module.
+If the user has enabled the "skip lock screen" feature in Developer Options, they must install and use the HoldOnFix LSPosed module.
